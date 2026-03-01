@@ -1,11 +1,12 @@
 <?php
-$servername = "localhost";
-$username = "root";
-$password = "";
-$database = "blood_donation_system";
+$servername = "127.0.0.1";   // use IP instead of localhost
+$username   = "root";
+$password   = "";
+$database   = "blood_donation_system";
+$port       = 3307;          // IMPORTANT: MySQL port
 
 // Create connection
-$conn = mysqli_connect($servername, $username, $password, $database);
+$conn = mysqli_connect($servername, $username, $password, $database, $port);
 
 // Check connection
 if (!$conn) {
